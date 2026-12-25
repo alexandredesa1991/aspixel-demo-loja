@@ -2,8 +2,8 @@
 
 Demonstração navegável real e repositório-template base do pacote **Loja Virtual / E-commerce** da **AS Pixel**.
 
-- **Demo ao vivo:** https://alexandredesa1991.github.io/aspixel-demo-loja/
-- **Site oficial AS Pixel:** https://alexandredesa1991.github.io/site-aspixel/
+- **Demo oficial:** https://aspixel.com.br/demos/loja/
+- **Site oficial AS Pixel:** https://aspixel.com.br/
 
 ## Recursos ativos nesta demonstração
 
