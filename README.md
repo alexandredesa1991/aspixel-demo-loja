@@ -5,6 +5,8 @@ Demonstração navegável real e repositório-template base do pacote **Loja Vir
 - **Demo oficial:** https://aspixel.com.br/demos/loja/
 - **Site oficial AS Pixel:** https://aspixel.com.br/
 
+> Base técnica: catálogo, sacola, frete e formas de pagamento. O visual de cada loja é desenhado para o cliente, e não uma troca de nome e fotos neste modelo.
+
 ## Recursos ativos nesta demonstração
 
 - Filtros de categoria, busca instantânea e ordenação por preço
