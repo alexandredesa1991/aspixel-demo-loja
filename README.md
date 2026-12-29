@@ -1,4 +1,4 @@
-# AS Pixel — Modelo & Template · Loja Virtual / E-commerce (R$ 2.190 – R$ 2.990)
+# AS Pixel — Modelo & Template · Loja Virtual / E-commerce (a partir de R$ 2.190)
 
 Demonstração navegável real e repositório-template base do pacote **Loja Virtual / E-commerce** da **AS Pixel**.
 
